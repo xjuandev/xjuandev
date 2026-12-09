@@ -1,7 +1,7 @@
 <a href="https://xjuandev.github.io">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
-    <img alt="Juan · Senior frontend engineer. I build fast, well-tested interfaces and the AI workflows around them." src="./assets/banner-light.svg" width="100%">
+    <img alt="Juan · Senior frontend engineer. I build web interfaces, and the AI workflows that help me build them." src="./assets/banner-light.svg" width="100%">
   </picture>
 </a>
 
@@ -9,7 +9,7 @@
 
 Senior frontend engineer from Colombia. Fifteen years in web development, the last ten in React and TypeScript. These days I'm growing into full-stack and AI engineering: I direct agents like a product owner and architect, writing the spec, defining the checks and reviewing what ships.
 
-<sub>🇨🇴 Ingeniero frontend senior en Colombia. Construyo interfaces rápidas y bien probadas, y los flujos de IA que las rodean. Sitio en español: <a href="https://xjuandev.github.io/es/">xjuandev.github.io/es</a></sub>
+<sub>🇨🇴 Ingeniero frontend senior en Colombia. Construyo interfaces web y los flujos de IA que me ayudan a construirlas. Sitio en español: <a href="https://xjuandev.github.io/es/">xjuandev.github.io/es</a></sub>
 
 ### Selected work
 
@@ -36,9 +36,9 @@ Senior frontend engineer from Colombia. Fifteen years in web development, the la
 
 ### How I work
 
-- **Fast feedback first.** Quick tests and short builds let a team change its mind cheaply.
-- **AI types, I judge.** I write the spec, define the checks, and review what ships.
-- **Private by default.** I prefer tools that keep data local and say plainly what they collect.
+- **Understand first, then build.** Before writing code I ask until the problem is clear and write it down. That spec is what guides both the team and the AI agents I build with.
+- **Direct feedback, for people and for agents.** In code reviews I say clearly what I see and explain why. I do it with junior developers, and I turned it into a workflow where AI agents review security, business logic and React practices.
+- **Agree on what "done" means.** Up front I agree with the team on what "done" means: tests, types and review. The same rules apply to code AI writes: if it doesn't pass, it doesn't ship.
 
 ### Tools
 
