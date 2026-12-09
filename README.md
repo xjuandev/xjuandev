@@ -7,7 +7,7 @@
 
 ### Hi, I'm Juan 👋
 
-Senior frontend engineer from Colombia. Fifteen years in web development, the last ten in React and TypeScript. These days I'm growing into full-stack and AI engineering: I direct agents like a product owner and architect, writing the spec, defining the checks and reviewing what ships.
+Senior frontend engineer from Colombia. Fifteen years in web development, the last ten focused on frontend, with React and TypeScript at the core. These days I'm growing into full-stack and AI engineering: I direct agents like a product owner and architect, writing the spec, defining the checks and reviewing what ships.
 
 <sub>🇨🇴 Ingeniero frontend senior en Colombia. Construyo interfaces web y los flujos de IA que me ayudan a construirlas. Sitio en español: <a href="https://xjuandev.github.io/es/">xjuandev.github.io/es</a></sub>
 
