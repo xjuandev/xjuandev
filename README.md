@@ -9,7 +9,7 @@
 
 Senior frontend engineer from Colombia. Fifteen years in web development, the last ten in React and TypeScript. These days I'm growing into full-stack and AI engineering: I direct agents like a product owner and architect, writing the spec, defining the checks and reviewing what ships.
 
-<sub>🇪🇸 Ingeniero frontend senior en Colombia. Construyo interfaces rápidas y bien probadas, y los flujos de IA que las rodean. Sitio en español: <a href="https://xjuandev.github.io/es/">xjuandev.github.io/es</a></sub>
+<sub>🇨🇴 Ingeniero frontend senior en Colombia. Construyo interfaces rápidas y bien probadas, y los flujos de IA que las rodean. Sitio en español: <a href="https://xjuandev.github.io/es/">xjuandev.github.io/es</a></sub>
 
 ### Selected work
 
@@ -49,8 +49,4 @@ Senior frontend engineer from Colombia. Fifteen years in web development, the la
 | **Quality** | Vitest · Jest · React Testing Library |
 | **AI-assisted** | Claude · Claude Code · Gemini · ChatGPT |
 
-### Find me
-
-[xjuandev.github.io](https://xjuandev.github.io) · [LinkedIn](https://www.linkedin.com/in/xjuandev)
-
-<sub>These are my only official profiles. Any other account using my name, photo or work is not me.</sub>
+<sub>Official profiles: <a href="https://xjuandev.github.io">xjuandev.github.io</a> · <a href="https://www.linkedin.com/in/xjuandev">LinkedIn</a>. Any other account using my name, photo or work is not me.</sub>
