@@ -17,11 +17,11 @@ Senior frontend engineer from Colombia. Fifteen years in web development, the la
   <tr>
     <td width="50%" valign="top">
       <h4><a href="https://github.com/xjuandev/scrinium">Scrinium</a></h4>
-      Finds the business rules in your codebase, explains them in plain language, and links each one to its exact line. Runs locally with open-source models, so your code never leaves your machine.
+      Finds the business rules in your codebase, explains them in plain language, and links each one to its exact line. Use open-source models on your own machine, so your code never leaves it, or bring your own API key.
       <br><br>
-      <code>Python</code> <code>Local LLMs</code>
+      <code>Python</code> <code>Open models</code> <code>BYOK</code>
       <br><br>
-      <a href="https://github.com/xjuandev/scrinium">Source</a> · <a href="https://xjuandev.github.io/scrinium/">Docs</a>
+      <a href="https://github.com/xjuandev/scrinium">Source</a> · <a href="https://xjuandev.github.io/scrinium/">Website</a>
     </td>
     <td width="50%" valign="top">
       <h4><a href="https://github.com/xjuandev/trickorsneak">Trick or Sneak</a></h4>
